@@ -6,6 +6,28 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.40</title>
+            <pubDate>Tue, 01 Dec 2026 20:35:32 +0000</pubDate>
+            <sparkle:version>0.99.40</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 34</p>
+<p>Better pictures of what others share in Zoom. This is still switched off unless you turned it on; a switch in Settings comes next.</p>
+<ul>
+<li>A slide shown again, after going back or when Zoom's window shifts, isn't saved again.</li>
+<li>Zoom's "has started screen sharing" banner isn't saved.</li>
+<li>Slides clicked through quickly each get their picture, and a meeting can hold up to 120 instead of 40.</li>
+<li>One slow picture no longer stops pictures for the rest of the meeting.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.40/Kera-v0.99.40.dmg"
+                length="21439943"
+                type="application/octet-stream"
+                sparkle:edSignature="KiIaw+j7iPb3HAFfGEJ5djSzRODFseOmSq3pOUduOARfHqbZBAlzvDZPj7rPE1CC+ZzSwzAaYR7B2rlosXaOBA==" />
+        </item>
+        <item>
             <title>Version 0.99.39</title>
             <pubDate>Tue, 01 Dec 2026 18:23:54 +0000</pubDate>
             <sparkle:version>0.99.39</sparkle:version>
