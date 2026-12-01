@@ -6,6 +6,28 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.41</title>
+            <pubDate>Tue, 01 Dec 2026 21:27:58 +0000</pubDate>
+            <sparkle:version>0.99.41</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 35</p>
+<p>Kera now saves the slides others share in Zoom calls, for everyone. Each slide is pinned to the transcript at the moment it showed, with its own mark. Never your own screen.</p>
+<ul>
+<li>On by default, with "Names from Zoom". Both are on Settings' main page and can be turned off.</li>
+<li>Needs Screen Recording. Kera never asks during a call; Settings shows an Allow button when it's missing.</li>
+<li>"Not this meeting" in the menu-bar panel stops it for the rest of a recording.</li>
+<li>The first time a slide is saved, Kera says so. Let people know.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.41/Kera-v0.99.41.dmg"
+                length="21450936"
+                type="application/octet-stream"
+                sparkle:edSignature="EuIfFoJ/n6u3x8AKdNc4p0d8Ppa87Y0PwQLoM3iBeXgz8Ka/Wmk0wMx7Ek97d9Ow+geoeg+hAIoYW2G8HCNuCQ==" />
+        </item>
+        <item>
             <title>Version 0.99.40</title>
             <pubDate>Tue, 01 Dec 2026 20:35:32 +0000</pubDate>
             <sparkle:version>0.99.40</sparkle:version>
