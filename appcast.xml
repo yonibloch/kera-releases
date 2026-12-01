@@ -6,6 +6,22 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.39</title>
+            <pubDate>Tue, 01 Dec 2026 18:23:54 +0000</pubDate>
+            <sparkle:version>0.99.39</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 33</p>
+<p>Google Meet in a browser is noticed again. After one slow check of the browser's tabs, Kera could stop looking at browser tabs until it was quit and opened again, so a Meet call in Dia, Chrome, Arc or Safari got no "Record?" and no recording. A slow check now just counts as one that ran out of time, and the next one runs as usual.</p>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.39/Kera-v0.99.39.dmg"
+                length="21451066"
+                type="application/octet-stream"
+                sparkle:edSignature="9uVvdIyODSMp38+0Q1VB5FM4qyK1DMZm9PIUGTBFkf98xZV9ekOiWEZoVmWpUwuVHqWjLpfl+5c+JBc57P83DA==" />
+        </item>
+        <item>
             <title>Version 0.99.38</title>
             <pubDate>Wed, 18 Nov 2026 21:34:34 +0000</pubDate>
             <sparkle:version>0.99.38</sparkle:version>
