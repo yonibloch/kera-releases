@@ -6,6 +6,25 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.48</title>
+            <pubDate>Wed, 02 Dec 2026 22:47:24 +0000</pubDate>
+            <sparkle:version>0.99.48</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Your own picture on "Me". Yoni, 2026-12-02: "why doesn't 'me' have a picture in Kera?"</p>
+<ul>
+<li><strong>"Me" shows your photo.</strong> Pictures are filed under a person's name, and your chip says "Me", so it never found yours. The picture store now knows your profile's name (the Library and the Reader tell it when they load the voice profiles, and again when they change) and an avatar labelled "Me" with no picture of its own shows that person's.</li>
+<li>Nothing else changes: other names still match only their own picture, and with no profile marked as you, "Me" stays the plain disc.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.48/Kera-v0.99.48.dmg"
+                length="21667593"
+                type="application/octet-stream"
+                sparkle:edSignature="WM2AbgBd31Mx6I+v2DqZs3mNkARpKU6lO78WqR0zESwFxgYzHtjYaeV3t08XR7uo9zoI4yA41iM8CGCZLJFvDg==" />
+        </item>
+        <item>
             <title>Version 0.99.47</title>
             <pubDate>Wed, 02 Dec 2026 21:23:34 +0000</pubDate>
             <sparkle:version>0.99.47</sparkle:version>
