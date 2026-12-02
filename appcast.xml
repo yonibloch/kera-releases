@@ -6,6 +6,32 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.46</title>
+            <pubDate>Wed, 02 Dec 2026 19:35:17 +0000</pubDate>
+            <sparkle:version>0.99.46</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>A fixes inbox, so any agent can correct a speaker name without Yoni's screen. Yoni's decision of 2026-12-02: "like the picture inbox, agents drop fixes and Kera applies them with undo."</p>
+<ul>
+<li><strong>One JSON fix per file.</strong> <code>~/Library/Application Support/Kera/fixes-inbox/&lt;anything&gt;.json</code>, written under a hidden or <code>.partial</code> name and renamed when complete. Kera looks shortly after launch and once a minute, never while recording and never while the library is being replaced.</li>
+<li><strong>relabel</strong> <code>{"kind":"relabel","meeting":"&lt;id&gt;","from":"&lt;label&gt;","to":"&lt;name&gt;"}</code>: in that one meeting, the Speaker Editor's own actions through <code>SpeakerEditorViewModel</code>: "Assign to…" for an existing person (an unnamed voice teaches their saved voice), "It's me" for your own profile (with its mic check), "Rename in this meeting" for a new name. <code>from</code> is the label in the transcript (<code>SPEAKER_02</code>, a name, <code>Me</code>) or the editor's "Speaker 3". <code>meeting</code> is the meeting id or its folder name.</li>
+<li><strong>merge</strong> <code>{"kind":"merge","from":"&lt;person&gt;","into":"&lt;person&gt;"}</code>: the operation Possible duplicates uses. Two saved voices: People's merge everywhere. A name with no saved voice into a person with one: Check library's merge. The 7-second Undo window is closed at once. Merges with your own profile are refused (they go through "Make these Me").</li>
+<li><strong>remove-voice-sample</strong> <code>{"kind":"remove-voice-sample","person":"&lt;person&gt;","sample":"&lt;meeting id or voice id&gt;"}</code>: new. Takes the voices a meeting taught (a meeting id), or one voice (a 10-character voice id), out of the person's saved voice, through <code>VoiceProfileStore.removeApprovedProfileVoices</code>, the journaled removal protected-person recovery uses, so Kera Sync keeps them out of this Mac's voice record. A sample that matches nothing is refused with the person's voices listed (id, source, how alike each is to your own voice). It never empties a saved voice. There is no button for it in People yet.</li>
+<li><strong>Matching.</strong> Names match a person's name or other name, any case and accents. No match, several, an unknown meeting, a label not in that meeting, or a file that isn't valid JSON: the file moves to <code>not-used/</code> with a <code>.txt</code> saying why, and nothing changes.</li>
+<li><strong>Receipts and never twice.</strong> A fix moves to <code>done/</code> before it is applied, and gets <code>&lt;file&gt;.txt</code> there with what changed, before and after. A name already in <code>done/</code> is never used again. A fix Kera stopped in the middle of says so in its <code>.txt</code> and is not tried again.</li>
+<li><strong>Undo.</strong> <code>{"kind":"undo","fix":"&lt;file in done/&gt;"}</code> is the Speaker Editor's Undo for a relabel, while the Kera that applied it keeps running (the newest 20), until People change or the meeting changes again. Merges and voice removals can't be undone from the inbox; their receipts say so.</li>
+<li><strong>How.</strong> <code>FixesInbox</code>, <code>Paths.fixesInbox</code>.</li>
+<li><strong>Tests.</strong> <code>FixesInboxTests</code> (each kind, each refusal, undo once, merge's Undo window closed, voices out of sync, never twice, unfinished files wait, nothing while recording, an interrupted fix noted).</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.46/Kera-v0.99.46.dmg"
+                length="21541307"
+                type="application/octet-stream"
+                sparkle:edSignature="KfruKY/b+Gdn893H5Q4S3kUsCUMi6QpJLdm2Aq37wOHNaFBc/eHtglPNGXnMkPLySP//CdHWu7OTUGFPg1ghBQ==" />
+        </item>
+        <item>
             <title>Version 0.99.45</title>
             <pubDate>Wed, 02 Dec 2026 15:18:25 +0000</pubDate>
             <sparkle:version>0.99.45</sparkle:version>
