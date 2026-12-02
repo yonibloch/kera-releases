@@ -6,6 +6,26 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.42</title>
+            <pubDate>Wed, 02 Dec 2026 01:10:50 +0000</pubDate>
+            <sparkle:version>0.99.42</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 36</p>
+<p>Kera can take people's photos from a pictures inbox, so faces show up on People without dragging each one onto a person's page.</p>
+<ul>
+<li>Put a picture named after the person in ~/Library/Application Support/Kera/photo-inbox/ (for example "Tal Zubalsky.jpg"; .png, .jpg, .jpeg or .heic). Within about a minute it becomes that person's photo and goes to your other Macs, like a dragged one.</li>
+<li>It's used only when exactly one person in People has that name or other name. Anything else moves to the inbox's "not-used" folder with a note saying why. Kera never adds people from it.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.42/Kera-v0.99.42.dmg"
+                length="21463760"
+                type="application/octet-stream"
+                sparkle:edSignature="J386/l8JfqBexozJ6U4zelYsyCqK7QXjjPrAiFwrXpkF7i5hDfqqdMV+afcK2tjXJrS8/1f/Gdjzwr6fpcjEDA==" />
+        </item>
+        <item>
             <title>Version 0.99.41</title>
             <pubDate>Tue, 01 Dec 2026 21:27:58 +0000</pubDate>
             <sparkle:version>0.99.41</sparkle:version>
