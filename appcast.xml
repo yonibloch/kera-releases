@@ -6,6 +6,27 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.43</title>
+            <pubDate>Wed, 02 Dec 2026 02:05:12 +0000</pubDate>
+            <sparkle:version>0.99.43</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 37</p>
+<p>Search finds what was on a slide. After each recording, Kera reads the words on the pictures pinned to it, the slides others shared and your own screenshots, on your Mac. Nothing is sent anywhere, and nothing is read during a call.</p>
+<ul>
+<li>Meetings search finds slide words, and opening the hit goes to that moment in the transcript.</li>
+<li>Pictures you already have are read in the background, a few minutes after Kera opens, never while recording.</li>
+<li>English and other Latin-script languages only: the Mac can't read Hebrew from a picture yet.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.43/Kera-v0.99.43.dmg"
+                length="21488843"
+                type="application/octet-stream"
+                sparkle:edSignature="GJwq0Vhw4ZBM9dF6+MT65kAaZH7Wg+5vpsUU6eaD2KKaYmk8/nOdcVOhHflXvU2Ni9SZdnx6VjiQXzh/M0kqCA==" />
+        </item>
+        <item>
             <title>Version 0.99.42</title>
             <pubDate>Wed, 02 Dec 2026 01:10:50 +0000</pubDate>
             <sparkle:version>0.99.42</sparkle:version>
