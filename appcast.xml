@@ -6,6 +6,27 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.45</title>
+            <pubDate>Wed, 02 Dec 2026 15:18:25 +0000</pubDate>
+            <sparkle:version>0.99.45</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 39</p>
+<p>Clears the 7 sync conflict copies left in your meetings on Dec 1 and 2.</p>
+<ul>
+<li>Six came from the slide words problem fixed in beta 38. Each held nothing its meeting doesn't already show.</li>
+<li>The seventh, in the Nov 2 meeting, held Mark Marinacci's name, which is already back in that meeting.</li>
+<li>Each Mac deletes these copies once, a few minutes after Kera opens, never while recording. Other copies stay.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.45/Kera-v0.99.45.dmg"
+                length="21492098"
+                type="application/octet-stream"
+                sparkle:edSignature="BsX3p6A6ploE1gLhiP0IzcjeOlYPRnd855kxcYNL8DlEg6P+E5TcXgFZnOM030iYQe3CjaysTBAlvYlGN9cEDw==" />
+        </item>
+        <item>
             <title>Version 0.99.44</title>
             <pubDate>Wed, 02 Dec 2026 03:41:25 +0000</pubDate>
             <sparkle:version>0.99.44</sparkle:version>
