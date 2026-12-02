@@ -6,6 +6,25 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.44</title>
+            <pubDate>Wed, 02 Dec 2026 03:41:25 +0000</pubDate>
+            <sparkle:version>0.99.44</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 38</p>
+<p>Slide words no longer get lost between your Macs. Beta 37 kept them in a file that syncs, so when another Mac sent its own older copy of a meeting, the words could be wiped and a sync conflict copy left behind. Each Mac now keeps the words it reads in a file of its own that never syncs, and reads its own copy of the pictures.</p>
+<ul>
+<li>Words lost this way come back by themselves a few minutes after Kera opens.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.44/Kera-v0.99.44.dmg"
+                length="21491870"
+                type="application/octet-stream"
+                sparkle:edSignature="6CYB04gLGzTthK1Yev6ggriD86IXJw3WTsg8RHtXTnqit0LbGHxdc4FZSG50t8CL4yxcNwX8fP63LV4y7P+ZAA==" />
+        </item>
+        <item>
             <title>Version 0.99.43</title>
             <pubDate>Wed, 02 Dec 2026 02:05:12 +0000</pubDate>
             <sparkle:version>0.99.43</sparkle:version>
