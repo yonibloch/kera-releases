@@ -6,6 +6,28 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.49</title>
+            <pubDate>Thu, 03 Dec 2026 00:55:45 +0000</pubDate>
+            <sparkle:version>0.99.49</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 43</p>
+<p>People in Kera now have a job title, and Kera stops filling in your own company.</p>
+<ul>
+<li>A job title on each person's page, under the name with the company. You can type it, and Kera fills it in from your Contacts when "From my Contacts" is on. It syncs between your Macs.</li>
+<li>Kera no longer fills in your own company on colleagues, and takes back the ones beta 41 filled. A company beside a name now means someone from outside.</li>
+<li>Company names from websites are cleaner: "We are Snap Inc." becomes "Snap Inc.", and a trailing "US" or "UK" is dropped. Names already filled are corrected.</li>
+<li>Copy for AI lists job titles at the top when someone in the meeting has one.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.49/Kera-v0.99.49.dmg"
+                length="21718248"
+                type="application/octet-stream"
+                sparkle:edSignature="9EZN3CpMcIbd5Z6ZoPK8cWsiL++JXXUvE/z+Tk/Dzk1ao/pcNQAnq4bN/3hi89ychsIFr1XKq3XZdgl0X06YAA==" />
+        </item>
+        <item>
             <title>Version 0.99.48</title>
             <pubDate>Wed, 02 Dec 2026 22:47:24 +0000</pubDate>
             <sparkle:version>0.99.48</sparkle:version>
