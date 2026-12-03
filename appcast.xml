@@ -6,6 +6,27 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.53</title>
+            <pubDate>Thu, 03 Dec 2026 22:32:11 +0000</pubDate>
+            <sparkle:version>0.99.53</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 47</p>
+<p>Kera's sync file gives back the disk space it no longer uses.</p>
+<ul>
+<li>The file that holds Kera Sync's state on each Mac only ever grew. Once, at launch, Kera now rewrites it without the unused space (about a third of it on a large library), and from then on it gives space back as it frees.</li>
+<li>The one-time cleanup takes about ten seconds on a large library. Settings shows "Preparing secure sync storage" while it runs. It waits for another launch if you are recording, if disk space is short, or if a download is waiting to be applied.</li>
+<li>Nothing in your library changes.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.53/Kera-v0.99.53.dmg"
+                length="21815694"
+                type="application/octet-stream"
+                sparkle:edSignature="o8dkAyDsIDhpn/6gft5FjofR80tRpkyymiN2dEzke9Z96C20KchOB3+O17j+FO8D93Gzj0xszX9rtmw/IczrCA==" />
+        </item>
+        <item>
             <title>Version 0.99.52</title>
             <pubDate>Thu, 03 Dec 2026 21:35:30 +0000</pubDate>
             <sparkle:version>0.99.52</sparkle:version>
