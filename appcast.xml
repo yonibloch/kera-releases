@@ -6,6 +6,28 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.55</title>
+            <pubDate>Fri, 04 Dec 2026 03:21:15 +0000</pubDate>
+            <sparkle:version>0.99.55</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 49</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 49</p>
+<p>Rest the pointer on a person's face and a card shows who they are.</p>
+<ul>
+<li>The card: their photo large, name, job and company, how many meetings, and "Open page".</li>
+<li>Where: the People list, the lines of a transcript, a meeting's people, and the "Often with" faces on a person's page, where it says how many meetings you had together.</li>
+<li>It never takes the keyboard, and it goes away when you click, scroll, type or switch apps.</li>
+<li>About and Settings show the right beta number again. They said "beta 32" since beta 33.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.55/Kera-v0.99.55.dmg"
+                length="21865966"
+                type="application/octet-stream"
+                sparkle:edSignature="S1lNQs244Thx6lzJMM2yzTol73IxVSmg1AZCYPzT21sG2ByXxPM+xhknJN2q+rjWw9syepI5y8jX+J7hwW9TDg==" />
+        </item>
+        <item>
             <title>Version 0.99.54</title>
             <pubDate>Fri, 04 Dec 2026 00:13:15 +0000</pubDate>
             <sparkle:version>0.99.54</sparkle:version>
