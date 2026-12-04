@@ -6,6 +6,29 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.54</title>
+            <pubDate>Fri, 04 Dec 2026 00:13:15 +0000</pubDate>
+            <sparkle:version>0.99.54</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 48</p>
+<p>A person's photo finally gets room.</p>
+<ul>
+<li>The person's page: the photo is twice as large, a rounded portrait beside a bigger name, with meetings, talking time, first heard and last heard as four clear numbers.</li>
+<li>Click the photo to see it large. Changing it stays on the camera button and on drag and drop.</li>
+<li>A person with no photo gets the same tile in their own color, with "Drop a photo here".</li>
+<li>Bigger faces in the People list.</li>
+<li>Sharper photos: a new or replaced photo is kept at 640 px, sharper and smaller than before. Photos you already have stay as they are.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.54/Kera-v0.99.54.dmg"
+                length="21830727"
+                type="application/octet-stream"
+                sparkle:edSignature="+wHM6Uy/+lH/9j9ghuywa5ShCkNezM8DxX9nyjfWnjVRMhKDkDox6xpzzi7wRVeokJf/dYABJxhsSFSwfD6NDQ==" />
+        </item>
+        <item>
             <title>Version 0.99.53</title>
             <pubDate>Thu, 03 Dec 2026 22:32:11 +0000</pubDate>
             <sparkle:version>0.99.53</sparkle:version>
