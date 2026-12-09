@@ -6,6 +6,26 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.56</title>
+            <pubDate>Wed, 09 Dec 2026 23:00:12 +0000</pubDate>
+            <sparkle:version>0.99.56</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 49</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 50</p>
+<p>Long calls on speakers no longer play back with an echo.</p>
+<ul>
+<li>When you take a call on your Mac's speakers, the mic also hears the other side. Kera lines that up with the call audio before it plays and transcribes the meeting. On some long calls it missed, so their voice came back a moment late, like a slap echo.</li>
+<li>Those calls now line up, and Kera hears the other side's words better: on the call that showed it, missed or wrong words from the other side fell from 4.3% to 1.8%.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.56/Kera-v0.99.56.dmg"
+                length="21865756"
+                type="application/octet-stream"
+                sparkle:edSignature="yathF6hxIF2DPBNamlXuoBCv+y0C0mBsy6zvIsf15QU0m/xJaf8E9tJCqmb2RLyzJV3Xxo59M5GKy/385NYPCQ==" />
+        </item>
+        <item>
             <title>Version 0.99.55</title>
             <pubDate>Fri, 04 Dec 2026 03:21:15 +0000</pubDate>
             <sparkle:version>0.99.55</sparkle:version>
