@@ -6,6 +6,27 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.57</title>
+            <pubDate>Thu, 10 Dec 2026 21:21:19 +0000</pubDate>
+            <sparkle:version>0.99.57</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 51</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 51</p>
+<p>Kera has a new icon and a new mark in the menu bar.</p>
+<ul>
+<li>The icon: two cream arcs facing each other around an orange quote mark, on Kera's dark green. It is drawn from the same shapes as the new Earshot icon, so the two sit alike in the Dock.</li>
+<li>The menu bar: the two arcs never move, and what sits between them tells you what Kera is doing. A quote mark means ready, a red quote mark with the timer means recording, three dots mean transcribing, two bars mean paused.</li>
+<li>Recording is easier to see on a dark menu bar: the arcs are light and the red is brighter. Before, the dark-bar picture still had a black spiral.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.57/Kera-v0.99.57.dmg"
+                length="21524372"
+                type="application/octet-stream"
+                sparkle:edSignature="8rU5U+lAf5zWGJPYaHIcgNaEWIUVczmAj0/4s3z5oQiOfanfeArxV2YXACQ8yWNA75A8UyNWf8jioCZuOgnhCQ==" />
+        </item>
+        <item>
             <title>Version 0.99.56</title>
             <pubDate>Wed, 09 Dec 2026 23:00:12 +0000</pubDate>
             <sparkle:version>0.99.56</sparkle:version>
