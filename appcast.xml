@@ -6,6 +6,27 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.58</title>
+            <pubDate>Fri, 11 Dec 2026 03:46:11 +0000</pubDate>
+            <sparkle:version>0.99.58</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 52</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 52</p>
+<p>Fixes beta 51 running hot. With beta 51, Kera kept most of a processor core busy all the time, even when it was not recording, which heats a laptop and drains its battery.</p>
+<ul>
+<li>The cause: the new menu bar mark was being drawn again and again without stopping.</li>
+<li>Now the mark is drawn only when it changes: when a recording starts, pauses or stops, each second of the timer, and when transcribing starts or ends.</li>
+<li>Nothing else changed. Recordings and transcripts made with beta 51 are fine.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.58/Kera-v0.99.58.dmg"
+                length="21523732"
+                type="application/octet-stream"
+                sparkle:edSignature="bYiNV4VAswNsZtrcq6lFUZzbWRop8+gF2hZNzV1IVYHIi/68a2D7voVKJEzjbq8pjEVIVOc2yAlQALf5fqgWDQ==" />
+        </item>
+        <item>
             <title>Version 0.99.57</title>
             <pubDate>Thu, 10 Dec 2026 21:21:19 +0000</pubDate>
             <sparkle:version>0.99.57</sparkle:version>
