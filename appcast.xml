@@ -6,6 +6,28 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item>
+            <title>Version 0.99.59</title>
+            <pubDate>Fri, 11 Dec 2026 23:03:07 +0000</pubDate>
+            <sparkle:version>0.99.59</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 53</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 53</p>
+<p>The slides row in the menu bar panel is now a switch.</p>
+<ul>
+<li>While Kera records a Zoom call, the panel shows "Saving slides others share" with a switch beside it. Turn it off to stop saving slides for that meeting. The old "Not this meeting" link looked like a note about the call, not something to click.</li>
+<li>Off is no longer final. The row stays and says "Not saving slides this meeting", and you can switch it back on in the same meeting. Slides already saved stay either way.</li>
+<li>The row counts the slides it has saved in the meeting, for example "3 saved".</li>
+<li>The first time Kera ever saves a slide, its notice also says where to turn slides off.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.59/Kera-v0.99.59.dmg"
+                length="21525894"
+                type="application/octet-stream"
+                sparkle:edSignature="BBJU0mzN4f7XuGKKamjrbrTvo02yVMnseieu42gMHCiWZIF9Lt0SHIj/TqdB34l9fnBtCNeGCDkHlMeSlkDlAg==" />
+        </item>
+        <item>
             <title>Version 0.99.58</title>
             <pubDate>Fri, 11 Dec 2026 03:46:11 +0000</pubDate>
             <sparkle:version>0.99.58</sparkle:version>
