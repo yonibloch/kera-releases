@@ -5,6 +5,38 @@
         <link>https://github.com/yonibloch/kera-releases/raw/main/appcast.xml</link>
         <description>Most recent updates to Kera.</description>
         <language>en</language>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.60</title>
+            <pubDate>Mon, 14 Dec 2026 12:50:56 +0000</pubDate>
+            <sparkle:version>0.99.60</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 54</sparkle:shortVersionString>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 54</p>
+<p>Kera is easier to start with for someone new, and it gains a Help menu.</p>
+<ul>
+<li>A Kera code: one line you paste on the setup card ("Paste Kera code") sets up transcription and summaries. Kera checks the code before saving it. There is a "Kera code" row in Settings, under Accounts, to change it later. If the code ever stops working, Kera says so in plain words and tells you who to ask.</li>
+<li>New installs name each person from the start, using names from Zoom and from the calendar invite. If you already use Kera, your choice stays as it is.</li>
+<li>"Open Kera when I log in": a switch on the setup card and on the main Settings page. It is off for people who already use Kera until they turn it on.</li>
+<li>A Help menu, with Kera Guide (usekera.com), What's New and Report a Problem…. A report is one file with Kera's logs and crash reports. It has no transcripts or audio, and the names, meeting titles and email addresses Kera knows are taken out. You choose where to send it.</li>
+<li>"Get early versions", under Advanced settings > General. On, you get every new version as soon as it is made, as before. Off, you get only versions that have been out for a few days. It is on if you already use Kera and off for new installs.</li>
+<li>"Show everything", under Advanced settings > General, shows Sync, the Voice Memos import, Slack huddles, Send diagnostics and the developer items. It is on if you already use Kera.</li>
+<li>The menu bar panel says what Start records: "Start records you only", with "+ Call audio" to add the other side. What Kera records did not change.</li>
+<li>Opened from the downloaded file, Kera offers to move itself to Applications.</li>
+<li>New installs: Kera asks you to name new voices, and saving shared slides starts off. If you already use Kera, both stay as you have them.</li>
+<li>The on-Mac speech model no longer downloads into your Documents folder on a new install. A Mac that already has it there keeps using it.</li>
+<li>Plaud import is gone. Meetings you imported from Plaud stay and open as before.</li>
+<li>A fix for transcripts with "Name each person" on: a word said just as the speaker changed could land with a sentence from seconds later, out of order. It now stays where it was said.</li>
+<li>Small fixes: clearer empty pages before the first meeting, and "Loading speech model…" in place of "Loading Hebrew model…" when the general model loads.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.60/Kera-v0.99.60.dmg"
+                length="22897073"
+                type="application/octet-stream"
+                sparkle:edSignature="GYxaHoyr0zCiE03EG+ZO69C4x1B1Z2wSbdyBH6rsfhuqn/L9Bzu0XBAAtXG4FrV6R0kFmKfBVgFQT22rASELBg==" />
+        </item>
         <item>
             <title>Version 0.99.59</title>
             <pubDate>Fri, 11 Dec 2026 23:03:07 +0000</pubDate>
