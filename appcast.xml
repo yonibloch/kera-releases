@@ -6,6 +6,33 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.61</title>
+            <pubDate>Fri, 18 Dec 2026 22:54:55 +0000</pubDate>
+            <sparkle:version>0.99.61</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 54</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 55</p>
+<p>A meeting's slides now sit beside the transcript.</p>
+<ul>
+<li>A Slides panel: a meeting with saved slides or screenshots opens with them in a column on the right, where Speakers opens. A Slides button with the count sits next to Speakers and switches between the two.</li>
+<li>It follows along. The slide for the line you are reading is lit and kept in view as you scroll or play.</li>
+<li>Click a slide in the panel and the transcript jumps to that moment. The audio stays where it is.</li>
+<li>Click a slide in the transcript to see it large. The arrow keys flip through the deck, Return shows it in the transcript, and Esc goes back. From there you can play from that moment, copy the slide, copy the words on it, open it in Preview or delete it.</li>
+<li>All slides: the whole deck in a grid, with a mark on the one you are reading.</li>
+<li>In the transcript, a click on a slide's time still moves the audio, as before.</li>
+<li>Meetings without slides look and work as they did.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.61/Kera-v0.99.61.dmg"
+                length="23028311"
+                type="application/octet-stream"
+                sparkle:edSignature="VY/VQ8DnG2+6GsxQYT0o6Vei8UQkPmDVk1Jbs8hRNmRuGkdwXDbntbohZOodNz3Pd4JJ4n41bm2cLpzmYZxYAQ==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.60</title>
             <pubDate>Mon, 14 Dec 2026 12:50:56 +0000</pubDate>
             <sparkle:version>0.99.60</sparkle:version>
