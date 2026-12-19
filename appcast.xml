@@ -6,6 +6,30 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.63</title>
+            <pubDate>Sat, 19 Dec 2026 21:31:13 +0000</pubDate>
+            <sparkle:version>0.99.63</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 56</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 56</p>
+<p>Find Photo, second pass.</p>
+<ul>
+<li>While it looks, the sheet now shows it: the waiting squares shimmer and one line says the step, such as "Searching Google…" or "Checking pictures…".</li>
+<li>A LinkedIn profile picture where the person is small in the frame is now offered whole. Before, it was dropped.</li>
+<li>Fixed: a lookup could keep looking forever. Looking now always ends, with whatever it found.</li>
+<li>Photo search keys in Settings save when you press Done or leave the field, not only on Return, and a saved key says "Saved". Emptying a field no longer removes a key; only Remove does.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.63/Kera-v0.99.63.dmg"
+                length="23179460"
+                type="application/octet-stream"
+                sparkle:edSignature="Z++faKsBX6A72eMTodw+KkJ3iPK7xE0R0IaM4H6NoneIUcFAO8AuMmFK3PhNCXtUK988ELAw11KXkChbPy7kDg==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.62</title>
             <pubDate>Sat, 19 Dec 2026 04:42:07 +0000</pubDate>
             <sparkle:version>0.99.62</sparkle:version>
