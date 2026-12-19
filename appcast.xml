@@ -6,6 +6,31 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.62</title>
+            <pubDate>Sat, 19 Dec 2026 04:42:07 +0000</pubDate>
+            <sparkle:version>0.99.62</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 55</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 55</p>
+<p>Find Photo: Kera can look for a person's picture.</p>
+<ul>
+<li>On a person's page in People, Find Photo… shows up to six pictures of them. Click the right one and press Use This Photo. Nothing is saved until you pick.</li>
+<li>It looks in your Contacts and your Google account first, then on the web.</li>
+<li>The web search needs a key. Add one under Settings > Accounts > Photo search: a SerpAPI key (Google Images, finds the most) or a Brave Search key. Without either, Kera uses your AI service's web search, which finds fewer.</li>
+<li>Only the person's name and company go out to the search service.</li>
+<li>The Slides panel beside the transcript arrived in the previous update, which was still labelled beta 54.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.62/Kera-v0.99.62.dmg"
+                length="23154847"
+                type="application/octet-stream"
+                sparkle:edSignature="aA/ABawtCfDogQ/4xdavu1LCNT3wH3tTfQDanzGMzo1hv+7Xe4BUeFkbHdPR4IoOFC8ieoFGSG67FuRdc3HoAw==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.61</title>
             <pubDate>Fri, 18 Dec 2026 22:54:55 +0000</pubDate>
             <sparkle:version>0.99.61</sparkle:version>
