@@ -6,6 +6,30 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.66</title>
+            <pubDate>Mon, 21 Dec 2026 23:14:55 +0000</pubDate>
+            <sparkle:version>0.99.66</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 59</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 59</p>
+<p>Calls in any browser.</p>
+<ul>
+<li>Kera now records Meet, Teams and Slack calls in any browser, not only the ones it knew by name. A browser it has never seen (Ardia, for one) is read the way Chrome and Safari are: the call is noticed in any tab, in front or not, and the other side is recorded.</li>
+<li>The first time Kera reads a new browser, macOS asks whether Kera may control it. Allow it, as for the others.</li>
+<li>Fixed: in a browser Kera didn't know, a call could go unnoticed, or be recorded with the other side silent.</li>
+<li>Fixed: in Safari, and in a browser that had just been opened, the other side of a call could be missing from the recording.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.66/Kera-v0.99.66.dmg"
+                length="23453702"
+                type="application/octet-stream"
+                sparkle:edSignature="FFWKXDS0tIUEPUA0Vng7UIOI+f2yv8JoHhn+dKhyRw6AgVgFuedSY75z1LJC/Rl5dWNWIZI5+meyPDO2LMXQAA==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.65</title>
             <pubDate>Mon, 21 Dec 2026 20:25:58 +0000</pubDate>
             <sparkle:version>0.99.65</sparkle:version>
