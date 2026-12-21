@@ -6,6 +6,28 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.65</title>
+            <pubDate>Mon, 21 Dec 2026 20:25:58 +0000</pubDate>
+            <sparkle:version>0.99.65</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 58</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 58</p>
+<p>Open in Claude.</p>
+<ul>
+<li>A new button beside Copy for AI: Open in Claude. One press opens the Claude app with the meeting attached as a file, the same words Copy for AI gives. Nothing is typed and nothing is sent, so you write what you want or run a skill on it.</li>
+<li>The button shows when the Claude app is on your Mac. Copy for AI works as before.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.65/Kera-v0.99.65.dmg"
+                length="23447956"
+                type="application/octet-stream"
+                sparkle:edSignature="2zhR38BdPQpG0PgiW16QQAuDLY+Y4+ItgVYWLQZhfs71VDXyFNxQ1MJC1yd01DCo2WV4JzwvgF6zwBZTfuSXBQ==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.64</title>
             <pubDate>Mon, 21 Dec 2026 17:45:10 +0000</pubDate>
             <sparkle:version>0.99.64</sparkle:version>
