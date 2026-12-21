@@ -6,6 +6,32 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.64</title>
+            <pubDate>Mon, 21 Dec 2026 17:45:10 +0000</pubDate>
+            <sparkle:version>0.99.64</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 57</sparkle:shortVersionString>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 57</p>
+<p>Your own Claude can read your Kera meetings, and summaries get an Action items list.</p>
+<ul>
+<li>Claude can read your meetings. With a Kera code that allows it, Kera sends each finished meeting's text to Kera's connector, where your own Claude reads it: ask about a meeting, find what someone said, or list this week's action items. What goes: the title, time and app, the people (with their email addresses, companies and job titles when Kera knows them), the summary, action items, transcript and the words on shared slides. Audio, voice samples and pictures never go there.</li>
+<li>Kera says what it sends right above "Use code", and sends nothing before you press it. Without such a code, nothing is sent and nothing changes.</li>
+<li>"Keep on this Mac", in a meeting's menu, keeps that meeting away from Claude. "Claude can read your meetings", in Settings under Accounts, turns it off and can remove what was sent.</li>
+<li>How to connect Claude: usekera.com/claude. What is sent, where it is kept and who can read it: usekera.com/privacy.</li>
+<li>Action items: a summary with points now ends with an "Action items" list, each with who and when where the meeting says it. It shows in the meeting, in Copy for AI and in the export folder.</li>
+<li>The export folder is fuller: each file now has who was there, the summary, the action items and other points before the transcript, and it follows renames and deletes.</li>
+<li>If you get only versions that have been out for a few days, this one also brings the Slides panel beside the transcript and Find Photo… on a person's page.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.64/Kera-v0.99.64.dmg"
+                length="23440699"
+                type="application/octet-stream"
+                sparkle:edSignature="/jF4h77kleVNMKqqHGIPlVFsQFI1tG17LgIKONmwfwbq62dhObzauUvpPasgh3DAFs4rMJl6/GDbrSmuHz71Aw==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.63</title>
             <pubDate>Sat, 19 Dec 2026 21:31:13 +0000</pubDate>
             <sparkle:version>0.99.63</sparkle:version>
