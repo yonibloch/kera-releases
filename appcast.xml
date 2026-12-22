@@ -6,6 +6,33 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.68</title>
+            <pubDate>Tue, 22 Dec 2026 22:58:22 +0000</pubDate>
+            <sparkle:version>0.99.68</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 61</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 61</p>
+<p>Send to EkoOS, for people at Eko.</p>
+<ul>
+<li>If the Google Calendar account in your Kera is an Eko one, Settings has a new row under Accounts: EkoOS. Sign in once in the browser with your Eko Google account. EkoOS lets in people who have an EkoOS user.</li>
+<li>Every meeting that came from your calendar then has a Send to EkoOS button beside Copy for AI, and on the "Transcript ready" notice. One press sends the meeting's text, its summary and who was on it. Audio and pictures never go.</li>
+<li>The button then says what EkoOS did with it, by EkoOS's own rules: visible soon, waiting for the host to share, or not added. Fix a name or the summary and it offers Send again.</li>
+<li>A meeting with no calendar event can't be sent, and the button says so.</li>
+<li>Deleting a meeting you sent asks whether to remove it from EkoOS too.</li>
+<li>Nothing changes for anyone else: no row, no button, and nothing is sent.</li>
+<li>Kera Cloud: a sign-in that takes too long now always says so, and switching it off without a network finishes by itself later.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.68/Kera-v0.99.68.dmg"
+                length="23679453"
+                type="application/octet-stream"
+                sparkle:edSignature="jX5C6CcQ0pF6C/K/ghgRnKECYN5cXC/S9UtNvPRhbqxb3IQXO6+sDOW17LghyDMGLPZ1jiWQykGCwd9ThXzrDg==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.67</title>
             <pubDate>Tue, 22 Dec 2026 15:13:03 +0000</pubDate>
             <sparkle:version>0.99.67</sparkle:version>
