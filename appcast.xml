@@ -6,6 +6,31 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.67</title>
+            <pubDate>Tue, 22 Dec 2026 15:13:03 +0000</pubDate>
+            <sparkle:version>0.99.67</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 60</sparkle:shortVersionString>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 60</p>
+<p>Kera Cloud: a switch in Settings.</p>
+<ul>
+<li>Kera Cloud is now a switch in Settings, under Accounts, off unless you turn it on. On, it keeps each meeting's text and its people on Kera's service, so Claude and other AI apps you connect can read your meetings. Audio, voice samples and pictures never go there.</li>
+<li>You no longer need a Kera code for it. Turn the switch on, read what goes, and sign in with Google once. For now it is open only to the Google work accounts Kera Cloud already knows.</li>
+<li>If a Kera code already turned this on for you, only the name changes: "Claude can read your meetings" is now "Kera Cloud", and "Let Claude read this meeting" in a meeting's menu is now "Send to Kera Cloud".</li>
+<li>"Keep on this Mac", in a meeting's menu, keeps a meeting out of Kera Cloud. Turning the switch off stops sending and can remove what was sent.</li>
+<li>How to connect Claude: usekera.com/claude. What is sent, where it is kept and who can read it: usekera.com/privacy.</li>
+<li>If you get only versions that have been out for a few days, this one also brings Open in Claude, a button beside Copy for AI that opens the Claude app with the meeting attached, and call recording in any browser, not only the ones Kera knew by name.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.67/Kera-v0.99.67.dmg"
+                length="23489179"
+                type="application/octet-stream"
+                sparkle:edSignature="OygrxL3u+2KV+qN8NPIAln75qrJjCcw5NPPy8sFdzF81cdBGfd+MCyMnob81Pt4RVnoJ6Ob0HDxlDVj1hgbPAg==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.66</title>
             <pubDate>Mon, 21 Dec 2026 23:14:55 +0000</pubDate>
             <sparkle:version>0.99.66</sparkle:version>
