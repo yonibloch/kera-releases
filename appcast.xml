@@ -6,6 +6,35 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.69</title>
+            <pubDate>Wed, 23 Dec 2026 16:36:05 +0000</pubDate>
+            <sparkle:version>0.99.69</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 62</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 62</p>
+<p>Send to EkoOS and Open in Claude, easier to read and use.</p>
+<ul>
+<li>The EkoOS button now gives a short answer you can read: In EkoOS, Waiting in EkoOS or Not in EkoOS. One line under the people in the meeting says the rest, such as who a waiting meeting waits for (the host, or an EkoOS admin).</li>
+<li>The button is first in the row, so Open in Claude and Copy for AI no longer move when its words change, and nothing drops into the » menu at the window's opening size.</li>
+<li>Press the answer for a small menu: Open EkoOS, and Remove from EkoOS…, which takes a meeting back without deleting it from Kera. It asks once, and reads Removing… until EkoOS confirms.</li>
+<li>People with an Eko Google Calendar see Send to EkoOS on every meeting before signing in. The first press signs you in. Nothing is sent until you press again.</li>
+<li>On the "Transcript ready" notice, Dismiss and Open stay where they are. Send to EkoOS has its own row under them.</li>
+<li>Signing out stops a send that is still running. No browser page opens while you are recording.</li>
+<li>Update in EkoOS shows when a sent meeting changed. Sending… has a spinner and says what it is waiting for.</li>
+<li>Plainer words when something fails, with a link to Settings where that is the fix.</li>
+<li>Open in Claude says Opening Claude… and tells you when it could not open.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.69/Kera-v0.99.69.dmg"
+                length="23748043"
+                type="application/octet-stream"
+                sparkle:edSignature="7hnh090wTGCFRnfKaeDm10r3o/heXYaHJpEcv+iQSs1q96xI3o9cGMjYQdpQegS+1V4VqP1FHB/rIRQXA4IqAw==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.68</title>
             <pubDate>Tue, 22 Dec 2026 22:58:22 +0000</pubDate>
             <sparkle:version>0.99.68</sparkle:version>
