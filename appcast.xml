@@ -6,6 +6,33 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.73</title>
+            <pubDate>Thu, 24 Dec 2026 05:05:25 +0000</pubDate>
+            <sparkle:version>0.99.73</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 65</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 65</p>
+<p>One card for saying who a voice is, everywhere.</p>
+<ul>
+<li>"Name them" on a meeting now opens the full card over the meeting: the voice's clips, a name field, the people Kera thinks it could be and why, and Name, It's me, Not a person and Skip. It goes through the unnamed voices one after another and closes by itself after the last, with Undo.</li>
+<li>"Name" on a transcript line stays the small list for one voice, now with "It's me" too.</li>
+<li>The same keys in every place: 1 to 3 pick a person and Space plays the voice.</li>
+<li>A key or a click names the person it was aimed at: the names stay where they were drawn, and a double-click acts on one voice only.</li>
+<li>In a small window the card shows fewer clips and its buttons always stay in view.</li>
+<li>If a meeting's transcript is redone while the card is up, nobody is named from the old one.</li>
+<li>"Edit speakers…" is now only the list, for fixing a name already given.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.73/Kera-v0.99.73.dmg"
+                length="24070771"
+                type="application/octet-stream"
+                sparkle:edSignature="HJ5AaMIf19snFdlj5nSw4AucvKp69n6eUZFcOqpGHaI1+oPIsM7I8zUJBHw7NSIw5WbbOzuXH/zYkxhyNzNCAw==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.72</title>
             <pubDate>Thu, 24 Dec 2026 02:28:25 +0000</pubDate>
             <sparkle:version>0.99.72</sparkle:version>
