@@ -6,6 +6,38 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.71</title>
+            <pubDate>Thu, 24 Dec 2026 00:05:40 +0000</pubDate>
+            <sparkle:version>0.99.71</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 63</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 63</p>
+<p>Kera no longer guesses a name for you, tells you when a call isn't being recorded, and gets you ready for the next call.</p>
+<ul>
+<li>Naming a voice no longer picks a name for you. A name is suggested only when the voice sounds like that person or they are on the invite, and Kera says which.</li>
+<li>When a call is on and you didn't answer, the menu bar says "Not recording" and a small pill with Record stays until you press it, close it or the call ends.</li>
+<li>Pop-ups show their whole text. The X only closes, and "Transcription needs attention" stays until you press it.</li>
+<li>Deleting or discarding takes a click. Return and Esc no longer do it by accident.</li>
+<li>A person's page opens with your last meeting with them and its summary, then the action items from your last three meetings that are theirs or yours. Voice, rename, merge and photo are at the bottom.</li>
+<li>Rest on a name in a meeting to see the last time you met.</li>
+<li>Meetings opens on your newest meeting, with Copy for AI beside Open transcript. Recent meetings in the menu bar have a copy button too.</li>
+<li>Find in a meeting also looks in the summary and action items, and search shows more of what was said.</li>
+<li>Settings has "Where your meetings go": what stays on this Mac and what goes to a service, line by line.</li>
+<li>Undo in People stays until your next change or until you leave People. With Kera Sync on, a merge or a removed voice can be undone for up to two minutes, and sometimes not at all; Kera says so before you confirm.</li>
+<li>Setup starts with your Kera code and ends on "Kera is ready", which shows where to find Kera.</li>
+<li>A recording that was cut short says so, and you can transcribe it, keep only the audio or delete it.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.71/Kera-v0.99.71.dmg"
+                length="24020009"
+                type="application/octet-stream"
+                sparkle:edSignature="kCgoeSurn5KVpaynaTVHQKXE8K9ah4M0NxvwETsV1jwMtL1BDGlw8PpxUG8F1dDI9CRe9o0OukdLZhGYPyyGCw==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.69</title>
             <pubDate>Wed, 23 Dec 2026 16:36:05 +0000</pubDate>
             <sparkle:version>0.99.69</sparkle:version>
