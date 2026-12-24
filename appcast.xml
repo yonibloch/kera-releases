@@ -6,6 +6,33 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.72</title>
+            <pubDate>Thu, 24 Dec 2026 02:28:25 +0000</pubDate>
+            <sparkle:version>0.99.72</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 64</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 64</p>
+<p>With Kera Sync on, a meeting you delete now stays deleted on every Mac.</p>
+<ul>
+<li>A meeting deleted on one Mac while Kera was closed on another could come back on all of them. It no longer does.</li>
+<li>A meeting deleted while Sync was paused, or during a recording, could be rebuilt without its audio. It no longer is.</li>
+<li>A meeting deleted a second time no longer stops Sync on a Mac that still held the first copy.</li>
+<li>When Kera isn't sure you deleted a meeting in this library folder, the meeting stays: a folder put back from a backup, or a delete made in a copy of the library, changes nothing on your other Macs.</li>
+<li>A voice memo imported again, or a meeting split again, is never mistaken for the one you deleted.</li>
+<li>A meeting that came back before this update may be deleted again, on every Mac, once the Mac that deleted it updates and syncs. Each Mac that had it keeps a copy in its Sync Trash for 30 days.</li>
+<li>Settings says that meetings you delete while Sync is off are deleted from your other Macs when you turn it back on.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.72/Kera-v0.99.72.dmg"
+                length="24099820"
+                type="application/octet-stream"
+                sparkle:edSignature="M91o8H0hmZZanBo/kBJNBqa11RCTjj7aCuQItpJ54G1bmJErVuogwEYUsOpDrxNysGyyMcchQsLuIeIt57igCQ==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.71</title>
             <pubDate>Thu, 24 Dec 2026 00:05:40 +0000</pubDate>
             <sparkle:version>0.99.71</sparkle:version>
