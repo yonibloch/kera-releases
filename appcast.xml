@@ -6,6 +6,34 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.75</title>
+            <pubDate>Fri, 25 Dec 2026 03:21:16 +0000</pubDate>
+            <sparkle:version>0.99.75</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 66</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 66</p>
+<p>A deleted meeting now waits 30 days in Recently deleted, and you can put it back.</p>
+<ul>
+<li>Deleting a meeting asks first and says there is a way back. Return cancels.</li>
+<li>Right after, "Meeting deleted" shows with Undo for 10 seconds. Until it goes, nothing is told to Kera Sync, Kera Cloud or EkoOS.</li>
+<li>Recently deleted is under Meetings while it holds something: each meeting with its days left, Put back and Delete now. It also lists what you deleted on your other Macs.</li>
+<li>While a meeting waits there it is gone from Meetings, search, people's pages, the menu bar, the export folder and Kera Cloud.</li>
+<li>Put back returns it with its names, summary, slides and audio, on every Mac with Kera Sync. Once the deletion has reached your other Macs it comes back as a fresh copy: old Kera Cloud links to it stop working, and EkoOS shows it twice if you send it again.</li>
+<li>Delete now clears this Mac only. Your other Macs keep their copy until its 30 days are up.</li>
+<li>After 30 days Kera removes it by itself. With Kera Sync on, a meeting's encrypted text stays in your iCloud after that.</li>
+<li>Update every Mac before relying on Put back: a Mac on an older beta still clears a deleted meeting's iCloud audio after 7 days.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.75/Kera-v0.99.75.dmg"
+                length="24245131"
+                type="application/octet-stream"
+                sparkle:edSignature="HzXdn/VJTb+dG5DqQotxLNSQDhuFqj12rFd5oyMIFkOq1qTpP//L+IrgbHfr4ozu2Ag31EOSZH42Bh6Qj4L/Bg==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.73</title>
             <pubDate>Thu, 24 Dec 2026 05:05:25 +0000</pubDate>
             <sparkle:version>0.99.73</sparkle:version>
