@@ -6,6 +6,30 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.76</title>
+            <pubDate>Fri, 25 Dec 2026 15:39:24 +0000</pubDate>
+            <sparkle:version>0.99.76</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 67</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 67</p>
+<p>A meeting that began with a shared screen keeps all of itself, and Meetings opens faster.</p>
+<ul>
+<li>If you share your screen for a moment and the meeting goes on in the room, Kera keeps the whole meeting. Before, it could fold away everything after the share and leave it out of the summary and Copy for AI.</li>
+<li>This applies when the call part is under 5 minutes and at least 5 minutes of talk follow. Meetings you already recorded this way open whole too: press Regenerate summary once on each.</li>
+<li>After a longer share, "Keep in meeting" sits beside "Remove this part". It puts the rest back in the meeting and its summary. "Keep as 1 meeting" now does the same.</li>
+<li>The Meetings list opens, filters and sorts faster, and a playing transcript follows along with less work.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.76/Kera-v0.99.76.dmg"
+                length="24224989"
+                type="application/octet-stream"
+                sparkle:edSignature="oJzIqLQo5QPaNjXxVPUV50KxPFZXZA58wfz+U/uYlJCxMnCCC03qBKzNQsM8Rdo2PFq1cRJZGdlyuDGPw9elCg==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.75</title>
             <pubDate>Fri, 25 Dec 2026 03:21:16 +0000</pubDate>
             <sparkle:version>0.99.75</sparkle:version>
