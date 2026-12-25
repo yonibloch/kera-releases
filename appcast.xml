@@ -6,6 +6,34 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.77</title>
+            <pubDate>Fri, 25 Dec 2026 20:29:11 +0000</pubDate>
+            <sparkle:version>0.99.77</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 68</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 68</p>
+<p>Calmer screens: the menu, a meeting's page, Meetings and People show less, and what matters comes first.</p>
+<ul>
+<li>The menu bar menu is shorter. It says whether calls record by themselves, your next meeting, Record now, and your last three meetings on one line each. Import audio moved to the "…" in Meetings and Report a Problem to Settings.</li>
+<li>A meeting's page opens with one line under the title: when, how long and who, with "Name them" when a voice has no name. Action items come first, then the summary. The toolbar is Open in Claude, Copy, Slides and "…", where Speakers and Send to EkoOS now are.</li>
+<li>To name a voice in a transcript, click its picture or name. The sound strip shows only while you play.</li>
+<li>Meetings is one line a meeting: time, title, a word only when it needs something, and the faces of who was there. Person, App and Needs a name are one Filter inside the search field.</li>
+<li>A meeting's preview shows who was there by face and first name, then its action items and summary.</li>
+<li>People opens on the person you met last, and the list is sorted by Recent. A person's voice buttons moved into the menu at the top right of their page.</li>
+<li>With "Record right away" on, a call that starts while the last one is still being transcribed now records by itself. Before, it was not recorded.</li>
+<li>Kera Sync: 15 ways a meeting could be lost, doubled, hidden or stuck are fixed. Update Kera on all your Macs, since an older one can still send an old change over a newer one.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.77/Kera-v0.99.77.dmg"
+                length="24281476"
+                type="application/octet-stream"
+                sparkle:edSignature="BJs5IUfD/JuTvxZj0j7jgdny2AFbA82DPvqk8bz/GnLAbQFUSXnuvk4rO4AD60tUT/VdiDLKNLBCnspAYMcrDw==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.76</title>
             <pubDate>Fri, 25 Dec 2026 15:39:24 +0000</pubDate>
             <sparkle:version>0.99.76</sparkle:version>
