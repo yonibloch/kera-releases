@@ -6,6 +6,33 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.78</title>
+            <pubDate>Sat, 26 Dec 2026 19:39:04 +0000</pubDate>
+            <sparkle:version>0.99.78</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 69</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 69</p>
+<p>Faster Sync, a lighter recording, and Copy summary.</p>
+<ul>
+<li>Kera Sync is quicker. A first upload of 400 meetings takes 44 seconds, was 81. A round with nothing new takes under a second, was more than 3.</li>
+<li>Meetings opens, filters and searches in about half the time, and a long transcript opens faster.</li>
+<li>Recording is much lighter on the processor and the battery. The pill's red dot used to redraw its whole window 24 times a second; it looks the same.</li>
+<li>"Copy summary" is new in every meeting's menu, beside Copy for AI: the summary and the action items, without the transcript.</li>
+<li>An empty Meetings list no longer asks you to pick a meeting. The question about a call now says "Not now" and "Add call audio".</li>
+<li>Kera Sync: pressing Resume while another Mac's change arrived, or while the network dropped, could leave Sync on "waiting for iCloud" for good. Fixed.</li>
+<li>Kera Sync and Recently deleted: five more ways a meeting could stay hidden, show twice or lose words are fixed. Update Kera on all your Macs, since an older one can still send an old change over a newer one.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.78/Kera-v0.99.78.dmg"
+                length="24346219"
+                type="application/octet-stream"
+                sparkle:edSignature="LVeCdAS3/zoiFeUt0yPcriA9FFXozsV6fn18KDZNViLpSnphUMZuXYMKPxr+FCLAd7dWXZIOh5UJmvAL+YDHCA==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.77</title>
             <pubDate>Fri, 25 Dec 2026 20:29:11 +0000</pubDate>
             <sparkle:version>0.99.77</sparkle:version>
