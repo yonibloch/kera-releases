@@ -6,6 +6,35 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.79</title>
+            <pubDate>Wed, 30 Dec 2026 00:16:04 +0000</pubDate>
+            <sparkle:version>0.99.79</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 70</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 70</p>
+<p>Delete now on all your Macs, a recording nothing can touch, and an echo rule that listens.</p>
+<ul>
+<li>"Delete now" in Recently deleted also removes the meeting from your other Macs when they next sync. A Mac with changes it had not sent keeps its copy, and a Mac with an older Kera keeps its copy for up to 30 days.</li>
+<li>A meeting that is being recorded can no longer be touched by the clean-up of crashed recordings. Putting back an old meeting in the first seconds of a new recording could erase the new one.</li>
+<li>"Me and the others": Kera now tells your voice from the other side's echo by the sound, not only by the words. A quick reply of yours stays, and a garbled echo goes. Meetings in this mode play both sides again; one saved before this beta does after a redo.</li>
+<li>A split or a merge reads every part back before the original is hidden. If something is short, your meeting stays as it was and Kera says so. The last word of a split stays.</li>
+<li>Search finds CAFÉ for café and treats extra spaces as one.</li>
+<li>Importing a damaged file says how much of it was read. Automatic audio removal skips a meeting with no words.</li>
+<li>A second voice no longer takes a named person's name on a weak match.</li>
+<li>The update window says "1.0 beta" and not "0.99". The pop-ups have the menu's paper look. VoiceOver can open recent meetings.</li>
+<li>Kera Sync: Resume during a wait could leave Sync on "will retry automatically", and a meeting put back on two Macs could show twice. Fixed. A recording longer than 37 hours stays readable.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.79/Kera-v0.99.79.dmg"
+                length="24522087"
+                type="application/octet-stream"
+                sparkle:edSignature="YsxaNBceZ1wZlOPpRH9FK1WxfijcTQo2Pw7v7/fL4bezgfsIwEiPDNOYjKDncZ6Zm/GkMznnJLhuyvfggTj1CQ==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.78</title>
             <pubDate>Sat, 26 Dec 2026 19:39:04 +0000</pubDate>
             <sparkle:version>0.99.78</sparkle:version>
