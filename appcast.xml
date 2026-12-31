@@ -6,6 +6,33 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.80</title>
+            <pubDate>Thu, 31 Dec 2026 23:07:38 +0000</pubDate>
+            <sparkle:version>0.99.80</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 71</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 71</p>
+<p>Older "Me and the others" meetings play both sides again, and four small fixes.</p>
+<ul>
+<li>Meetings saved as "Me and the others" before beta 70 played only your microphone. Kera now adds the track with both sides in the background, one meeting at a time, starting about 15 minutes after launch. The words stay as they are and there is nothing to press. It uses about 115 MB more disk per hour of meeting.</li>
+<li>A full disk says so. Compress and Kera Sync's audio name the full disk and not a damaged file or iCloud, wait, and go on by themselves when there is room.</li>
+<li>Compress keeps a meeting's compressed sound until its replacement is written and checked, and can no longer keep a shortened recording when "Remove this part" and its Undo happen while it works.</li>
+<li>With a silent microphone, the others' sound is no longer shifted by half a second in the track Kera plays.</li>
+<li>Nothing heavy starts in the moment after Stop: Compress, the quiet repair and Kera Sync's audio wait until the recording is safely queued.</li>
+<li>Kera's log no longer holds meeting titles, people's names or file paths.</li>
+<li>Kera Sync: one track that could not be prepared no longer stops the rest of the audio from going up, and audio goes up about 30 seconds after a recording ends.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.80/Kera-v0.99.80.dmg"
+                length="24469048"
+                type="application/octet-stream"
+                sparkle:edSignature="2jrZo6yMhlTtbNw2upmqYuNTPVf0NGdQQ4U9FK7TW9yfCv31hP/uoIxccU+sCwz7gw35ERJSJJ/OAb7lznIvBg==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.79</title>
             <pubDate>Wed, 30 Dec 2026 00:16:04 +0000</pubDate>
             <sparkle:version>0.99.79</sparkle:version>
