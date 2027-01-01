@@ -6,6 +6,34 @@
         <description>Most recent updates to Kera.</description>
         <language>en</language>
         <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
+            <title>Version 0.99.81</title>
+            <pubDate>Fri, 01 Jan 2027 16:25:32 +0000</pubDate>
+            <sparkle:version>0.99.81</sparkle:version>
+            <sparkle:shortVersionString>1.0 beta 72</sparkle:shortVersionString>
+            <sparkle:channel>beta</sparkle:channel>
+            <kera:readsChannels>beta</kera:readsChannels>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p>Kera 1.0 beta 72</p>
+<p>A clearer Record screen, and a place for recordings that have no transcript.</p>
+<ul>
+<li>The menu bar panel says who is being recorded. At rest there is only Record now. If Kera did not notice your call, it says "Only you are being recorded." and "+ System audio" adds everything your Mac plays. When Kera sees the call, the button names it, for example "+ Zoom audio".</li>
+<li>"Options" is gone while you record. Right-click the recording line to choose "Transcribe this one on this Mac" for a single recording. Its sound then stays off the cloud. An AI summary still sends the text.</li>
+<li>Meetings, Filter, "Not transcribed" lists recordings that failed, were stopped or were cut short. You can transcribe, play or delete them there.</li>
+<li>If you refuse system audio, Kera tells you at once and goes on with your microphone.</li>
+<li>A problem with the call's file no longer ends the recording: your microphone goes on.</li>
+<li>Pausing and stopping a microphone-only recording no longer leaves the sound out of your next call.</li>
+<li>"Stop transcribing" answers at once, and the notification about a failed transcription opens that recording.</li>
+<li>"Downloading language model" shows only when something is downloading.</li>
+</ul>
+            ]]></description>
+            <enclosure
+                url="https://github.com/yonibloch/kera-releases/releases/download/v0.99.81/Kera-v0.99.81.dmg"
+                length="24666331"
+                type="application/octet-stream"
+                sparkle:edSignature="xwf9fNM21z+CUB8Jrhs8k7K3dtNdJJvfB6tIxpTUQk3Uez1Ef1rb5EMTCFQ82GX6egcVD/MYX38GfynMT5EQCw==" />
+        </item>
+        <item xmlns:kera="https://github.com/yonibloch/kera/xml-namespaces/appcast">
             <title>Version 0.99.80</title>
             <pubDate>Thu, 31 Dec 2026 23:07:38 +0000</pubDate>
             <sparkle:version>0.99.80</sparkle:version>
